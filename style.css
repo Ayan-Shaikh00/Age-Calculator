@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html , body {
+    height: 100%;
+    width: 100%;
+    background-color: #8eb5f0;
+    border: 10px solid black;
+}
+
+main{
+background-color: #aaee99;
+height: 30rem;
+width: 40rem;
+position: relative;
+top: 50%;
+left: 50%;
+translate: -50% -50%;
+border: 10px solid black;
+border-radius: 50px;
+box-shadow: 10px 10px ;
+}
+
+label{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    margin-top: 4rem;
+    padding-left: 3rem;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: rgb(93, 103, 241);
+}
+
+input{
+    height: 90px;
+    width: 20rem;
+    border: 5px solid black;
+    border-radius: 20px;
+    box-shadow: 10px 10px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 45px;
+    position: absolute;
+    left: 17rem;
+    top: 5rem;
+}
+
+input:hover{
+    background-color: yellow;
+}
+
+button{
+    height: 7rem;
+    width: 11rem;
+    border: 5px solid black;
+    border-radius: 40px;
+    box-shadow: 5px 5px;
+    position: absolute;
+    left: 0.5rem;
+    top: 21rem;
+    background-color: #ffffff;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+}
+
+button:hover{
+    background-color: rgb(95, 140, 223);
+}
+
+p{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;
+    position: absolute;
+    top: 14rem;
+    left: 5rem;
+}
+
+h2{
+    position: relative;
+    left: 45rem;
+    top: 20rem;
+    font-size: 50px;
+}
